@@ -12,7 +12,7 @@ Welcome to the tricerashopper wiki!
 
 ##Postgres
 Local Postgresql
-- when restarting servers, check is postgres is running
+- when restarting servers, check if postgres is running
 - to start postgres: ```sudo service start postgresql start```
 
 ##Updates
