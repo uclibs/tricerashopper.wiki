@@ -11,7 +11,7 @@ Welcome to the tricerashopper wiki!
 * Ensure it's running by looking for processes 'sudo nohup java -jar start.jar' and 'java -jar start.jar'
 
 ##Postgres
-Local Postgresql
+Local Postgresql - if error page is displaying instead of homepage, this is likely the cause
 - when restarting servers, check if postgres is running
 - to start postgres: ```sudo service start postgresql start```
 
