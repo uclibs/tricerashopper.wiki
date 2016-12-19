@@ -20,10 +20,8 @@ Local Postgresql
 2. ```cd /var/www/tricerashopper```
 3. su tricerashopper
 4. git pull
-* if database updates are involved
-5. RAILS_ENV=production rake db:migrate
-* if styles have changed
-6. RAILS_ENV=production rake assets:precompile
+5. If database updates are involved, ```RAILS_ENV=production rake db:migrate```
+6. If styles have changed, ```RAILS_ENV=production rake assets:precompile```
 7. exit
 8. ```sudo apachectl stop```
 9. ```sudo apachectl start```
