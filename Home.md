@@ -6,14 +6,14 @@ Welcome to the tricerashopper wiki!
 
 ##Solr
 * Solr must be running for tricerashopper to function. When the server is restarted, solr may need to be started manually.
-* ```cd /opt/solr```
-* ```sudo nohup java -jar start.jar &```
-* Ensure it's running by looking for processes 'sudo nohup java -jar start.jar' and 'java -jar start.jar'
+* ```sudo service solr [stop|start|restart]```
+* Ensure it's running by looking for Solr process
+* ```ps aux | grep solr```
 
 ##Postgres
 Local Postgresql - if error page is displaying instead of homepage, this is likely the cause
 - when restarting servers, check if postgres is running
-- to start postgres: ```sudo service start postgresql start```
+- to start postgres: ```sudo systemctl start postgresql```
 
 ##Updates
 1. After an update on GH, log in to server as a sudoer
