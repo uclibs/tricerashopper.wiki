@@ -9,10 +9,14 @@ sudo yum clean all && sudo yum update -y
 sudo yum install -y pygpgme curl
 sudo curl --fail -sSLo /etc/yum.repos.d/passenger.repo https://oss-binaries.phusionpassenger.com/yum/definitions/el-passenger.repo
 sudo yum install -y mod_passenger || sudo yum-config-manager --enable cr && sudo yum install -y mod_passenger
-[source](https://www.phusionpassenger.com/library/install/apache/install/oss/el7/)  
+ 
 ```
+[source](https://www.phusionpassenger.com/library/install/apache/install/oss/el7/) 
+
+
 ```
 # /etc/httpd/conf.d/tricerashopper.conf
+
 <VirtualHost *:80>
     ServerName lucy.libraries.uc.edu
 
